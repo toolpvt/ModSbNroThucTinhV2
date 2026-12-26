@@ -1,0 +1,11 @@
+{
+  "Version": "3.0",
+  "Notification": "Fix lỗi boss",
+  "Update": [
+    {
+      "Name": "Assembly-CSharp.dll",
+      "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/Assembly-CSharp.dll",
+      "Path": "\\"
+    }
+  ]
+}
