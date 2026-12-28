@@ -1,10 +1,25 @@
 {
-  "Version": "3.0",
-  "Notification": "Fix lỗi boss",
+  "Version": "2.0",
+  "Notification": "Update",
   "Update": [
+    {
+      "Name": "iditem.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/iditem.txt",
+      "Path": "\\"
+    },
+    {
+      "Name": "mapid.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/mapid.txt",
+      "Path": "\\"
+    },
     {
       "Name": "Assembly-CSharp.dll",
       "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/Assembly-CSharp.dll",
+      "Path": "\\"
+    },
+    {
+      "Name": "QLTK.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/QLTK.exe",
       "Path": "\\"
     }
   ]
