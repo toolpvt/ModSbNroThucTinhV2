@@ -15,7 +15,7 @@
     {
       "Name": "Assembly-CSharp.dll",
       "Link": "https://raw.githubusercontent.com/toolpvt/ModSbNroThucTinhV2/main/Assembly-CSharp.dll",
-      "Path": "\\"
+      "Path": "Dragonboy_vn_v230_Data\\Managed\\"
     },
     {
       "Name": "QLTK.exe",
